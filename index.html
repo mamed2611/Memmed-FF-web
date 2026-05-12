@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Listings</title>
+  <link rel="stylesheet" href="mamedwebffcss.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background-color: hsl(180, 52%, 96%);
+      font-family: sans-serif;
+      font-size: 15px;
+    }
+    .header {
+      background-color: hsl(180, 29%, 50%);
+      height: 150px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 60px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      padding: 32px 40px;
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+    .card.featured {
+      border-left: 5px solid hsl(180, 29%, 50%);
+    }
+    .card img {
+      width: 88px;
+      height: 88px;
+    }
+ 
+    .info {
+      flex: 1;
+    }
+ 
+    .company {
+      color: hsl(180, 29%, 50%);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+ 
+    .new {
+      background-color: hsl(180, 29%, 50%);
+      color: white;
+      padding: 4px 8px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+ 
+    .feat {
+      background-color: hsl(180, 14%, 20%);
+      color: white;
+      padding: 4px 8px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+ 
+    .info h2 {
+      font-size: 18px;
+      color: hsl(180, 14%, 20%);
+      margin: 10px 0 8px;
+    }
+ 
+    .details {
+      color: hsl(180, 8%, 52%);
+    }
+ 
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .tags span {
+      background-color: hsl(180, 52%, 93%);
+      color: hsl(180, 29%, 50%);
+      padding: 6px 10px;
+      border-radius: 4px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+ 
+    .tags span:hover {
+      background-color: hsl(180, 29%, 50%);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="header"></div>
+  <div class="container">
+    <div class="card featured">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Photosnap <span class="new">New!</span> <span class="feat">Featured</span></p>
+        <h2>Senior Frontend Developer</h2>
+        <p class="details">1d ago · Full Time · USA Only</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Senior</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+    </div>
+ 
+    <div class="card featured">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Manage <span class="new">New!</span> <span class="feat">Featured</span></p>
+        <h2>Fullstack Developer</h2>
+        <p class="details">1d ago · Part Time · Remote</p>
+      </div>
+      <div class="tags">
+        <span>Fullstack</span>
+        <span>Midweight</span>
+        <span>Python</span>
+        <span>React</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Account <span class="new">New!</span></p>
+        <h2>Junior Frontend Developer</h2>
+        <p class="details">2d ago · Part Time · USA Only</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Junior</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Sass</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">MyHome</p>
+        <h2>Junior Frontend Developer</h2>
+        <p class="details">5d ago · Contract · USA Only</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Junior</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Loop Studios</p>
+        <h2>Software Engineer</h2>
+        <p class="details">1w ago · Full Time · Worldwide</p>
+      </div>
+      <div class="tags">
+        <span>Fullstack</span>
+        <span>Midweight</span>
+        <span>JavaScript</span>
+        <span>Ruby</span>
+        <span>Sass</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">FaceIt</p>
+        <h2>Junior Backend Developer</h2>
+        <p class="details">2w ago · Full Time · UK Only</p>
+      </div>
+      <div class="tags">
+        <span>Backend</span>
+        <span>Junior</span>
+        <span>Ruby</span>
+        <span>RoR</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Shortly</p>
+        <h2>Junior Developer</h2>
+        <p class="details">2w ago · Full Time · Worldwide</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Junior</span>
+        <span>HTML</span>
+        <span>JavaScript</span>
+        <span>Sass</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Insure</p>
+        <h2>Junior Frontend Developer</h2>
+        <p class="details">2w ago · Full Time · USA Only</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Junior</span>
+        <span>JavaScript</span>
+        <span>Vue</span>
+        <span>Sass</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">Eyecam Co.</p>
+        <h2>Full Stack Engineer</h2>
+        <p class="details">3w ago · Full Time · Worldwide</p>
+      </div>
+      <div class="tags">
+        <span>Fullstack</span>
+        <span>Midweight</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Django</span>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <img src="" alt="logo">
+      <div class="info">
+        <p class="company">The Air Filter Company</p>
+        <h2>Front-end Dev</h2>
+        <p class="details">1mo ago · Part Time · Worldwide</p>
+      </div>
+      <div class="tags">
+        <span>Frontend</span>
+        <span>Junior</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Sass</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
